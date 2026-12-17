@@ -322,7 +322,11 @@
     ]}
   };
 
-  function nv(q){ return 'https://map.naver.com/p/search/' + encodeURIComponent(q); }
+  function nv(q){
+    if (q.indexOf('AEWOL') === 0) return 'https://naver.me/xqbNCGsh';
+    if (q.indexOf('성산우리') === 0) return 'https://naver.me/GLh54uCn';
+    return 'https://map.naver.com/p/search/' + encodeURIComponent(q);
+  }
   document.getElementById('daylist').addEventListener('click', function(e){
     var a = e.target.closest('a.gosum');
     if (!a) return;
