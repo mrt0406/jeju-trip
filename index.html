@@ -164,9 +164,9 @@
         <div class="list">
           <div class="row"><div class="t">08:00</div><div><div class="b">호텔 조식, 09:00 체크아웃</div></div></div>
           <div class="row"><div class="t">10:15</div><div><div class="b">스누피 가든</div><div class="n">관람 · 체험 2시간</div></div></div>
-          <div class="row"><div class="t">12:15</div><div><div class="b">점심 미정</div></div></div>
+          <div class="row"><div class="t">12:15</div><div><div class="b">삼화가츠우동 점심</div></div></div>
           <div class="row"><div class="t">15:25</div><div><div class="b">숨비스피커</div></div></div>
-          <div class="row"><div class="t">17:00</div><div><div class="b">삼화가츠우동 저녁</div></div></div>
+          <div class="row"><div class="t">17:00</div><div><div class="b">성산 맛있네 식당 저녁</div></div></div>
           <div class="row"><div class="t">19:00</div><div><div class="b">성산우리집펜션 체크인</div><div class="n">휴식</div></div></div>
           <div class="row"><div class="t">21:30</div><div><div class="b">취침</div></div></div>
         </div>
@@ -303,9 +303,9 @@
     3: {t:'1/20 (수) 서귀포 → 성산', rows:[
       ['08:00','호텔 조식, 09:00 체크아웃','',''],
       ['10:15','스누피 가든','관람 · 체험 2시간','스누피가든 제주'],
-      ['12:15','점심 미정','',''],
+      ['12:15','삼화가츠우동 점심','','삼화가츠우동'],
       ['15:25','숨비스피커','함덕, 14~16시','숨비스피커'],
-      ['17:00','삼화가츠우동 저녁','17~21시','삼화가츠우동'],
+      ['17:00','성산 맛있네 식당 저녁','17~21시','성산 맛있네 식당'],
       ['19:00','성산우리집펜션 체크인','휴식','성산우리집펜션'],
       ['21:30','취침','','']
     ]},
@@ -323,6 +323,7 @@
   function nv(q){
     if (q.indexOf('AEWOL') === 0) return 'https://naver.me/xqbNCGsh';
     if (q.indexOf('성산우리') === 0) return 'https://naver.me/GLh54uCn';
+    if (q.indexOf('성산 맛있네') === 0) return 'https://naver.me/FO9o5dYa';
     return 'https://map.naver.com/p/search/' + encodeURIComponent(q);
   }
   document.getElementById('daylist').addEventListener('click', function(e){
